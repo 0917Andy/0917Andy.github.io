@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电动车品牌展示 - 小牛、九号、极核</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>E-Bike Hub</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active" data-filter="all">全部车型</a></li>
+                    <li><a href="#" data-filter="niu">小牛</a></li>
+                    <li><a href="#" data-filter="ninebot">九号</a></li>
+                    <li><a href="#" data-filter="aieagle">极核</a></li>
+                </ul>
+                <div class="type-filter">
+                    <button class="type-btn active" data-type="all">全部类型</button>
+                    <button class="type-btn" data-type="bicycle">电动自行车</button>
+                    <button class="type-btn" data-type="motorcycle">电动摩托车</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+        <div class="container">
+            <!-- 品牌介绍 -->
+            <section class="brand-intro">
+                <h1>寻找适合您的产品</h1>
+                <p>探索小牛、九号、极核三大品牌电动车的高端极致科技，找到最适合您的出行伙伴。</p>
+            </section>
+
+            <!-- 车型展示 -->
+            <section class="vehicles-section">
+                <!-- 小牛品牌 -->
+                <div class="brand-section" id="niu">
+                    <div class="brand-header">
+                        <img src="img/NIU-LOGO.png" alt="小牛">
+                        <h2>小牛电动</h2>
+                        <span class="brand-tag">智能锂电车型</span>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-bicycle"></i> 电动自行车</h3>
+                        <div class="vehicles-grid">
+
+
+                            <!-- 小牛FXT Ultra -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/FXT Ultra.png" alt="FXT Ultra">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>FXT Ultra</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah新能安锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>105km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">X型鹰眼大灯，超增压真续航锂电，满盘12寸幻神电机，BOOST弹射模式</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+                            <!-- 小牛FXT Citi ABS -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/FXT Citi ABS.png" alt="FXT Citi ABS">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>FXT Citi ABS</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>95km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">汽车级毫米波雷达，全尺寸TFT真彩屏，全局视野，车规级AI全屏导航</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛FXT Citi (LI) -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/FXT Citi (LI).png" alt="FXT Citi (LI)">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>FXT Citi (LI)</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>95km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">魔术轮旋钮交互科技，赛福联合调教双通道真ABS，OkGO无感解锁</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛NXT Ultra -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/NXT Ultra.png" alt="NXT Ultra">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>NXT Ultra</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah新能安锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>105km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">潮流风格开创者，GOFar长续航科技，顶尖电能，12寸超能满盘电机</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛NXT Pro -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/NXT Pro.png" alt="NXT Pro">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>NXT Pro</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>90km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">双臂堆叠围栏车架，汽车级毫米波雷达，110mm超宽轮胎</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛NXT Hyper -->
+                            <div class="vehicle-card" data-brand="niu" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/NXT Hyper.png" alt="NXT Hyper">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>NXT Hyper</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>98km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">首创轻量化单摇臂结构，TKX.LAB独家定制赛道运动避震系统，纯进口米其林轮胎</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-motorcycle"></i> 电动摩托车</h3>
+                        <div class="vehicles-grid">
+
+
+                            <!-- 小牛RQi ABS 动力版 -->
+                            <div class="vehicle-card" data-brand="niu" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/RQi ABS 动力版.png" alt="RQi ABS 动力版">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>RQi ABS 动力版</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V36Ah*2锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>100km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>119km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">18000W中置电机，布雷博卡钳+倍耐力轮胎，创新设计语言，Air-Surface空气几何折面</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛RQi CBS 动力版 -->
+                            <div class="vehicle-card" data-brand="niu" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/RQi CBS 动力版.png" alt="RQi CBS 动力版">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>RQi CBS 动力版</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V36Ah*2锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>100km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>119km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">悬浮式引力壳体，创新结构搭接，四重元素空间，探索城市新生</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 小牛X3 Sport 电摩版 -->
+                            <div class="vehicle-card" data-brand="niu" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/X3 Sport 电摩版.png" alt="X3 Sport 电摩版">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>X3 Sport 电摩版</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V32Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>75km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>64km (工况)*续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">人体工学设计，拉力型防滑坐垫，天使眼大灯，矢量正弦波控制器</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 九号品牌 -->
+                <div class="brand-section" id="ninebot">
+                    <div class="brand-header">
+                        <img src="img/NINEBOT-LOGO.png" alt="九号">
+                        <h2>九号电动</h2>
+                        <span class="brand-segway">SEGWAY</span>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-bicycle"></i> 电动自行车</h3>
+                        <div class="vehicles-grid">
+                            
+                            
+                            <!-- 九号Dz 110P EVA联名款 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/Dz 110P EVA联名款.png" alt="Dz 110P EVA联名款">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>Dz 110P EVA联名款</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">EVA初号机配色，7寸TFT智驾系统，前后双线性ABS防抱死系统</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+                            <!-- 九号Dz 110P -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/Dz 110P.png" alt="Dz 110P">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>Dz 110P</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">整车IPX5、电池IPX7防水等级，合金钢车架，玛吉斯轮胎</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号Dz 110P Mk2 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/Dz 110P Mk2.png" alt="Dz 110P Mk2">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>Dz 110P Mk2</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">升级版HC420合金钢双管车架，玛吉斯半热熔运动宽胎，对向四活塞辐射卡钳</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号MMAX2 110P -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/MMAX2 110P.png" alt="MMAX2 110P">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>MMAX2 110P</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">双弓型复合车架，前碟后碟+能量回收制动系统（EABS）+前后阀式ABS防抱死系统</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号MMAX2 明日香联名款 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/MMAX2 明日香联名款.png" alt="MMAX2 明日香联名款">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>MMAX2 明日香联名款</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">EVA二号机配色，玛吉斯轮胎，5寸TFT，GPS+北斗+基站三重定位</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号MMAX 110 Mk2 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/MMAX 110 Mk2.png" alt="MMAX 110 Mk2">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>MMAX 110 Mk2</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>48V30Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>25km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>85km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">高强度三重管车架，RideyFUN 智驾系统5寸TFT，黑匣子+事故主动求救</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-motorcycle"></i> 电动摩托车</h3>
+                        <div class="vehicles-grid">
+                            
+                            
+                            <!-- 九号E300P MK2 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/E300P MK2.png" alt="E300P MK2">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>E300P MK2</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>74V28Ah*3锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>135km/h 三电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>125km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">高性能未来旗舰，顶峰相见；探索性能之巅的电摩王者</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号E200P MK2 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/E200P MK2.png" alt="E200P MK2">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>E200P MK2</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>74V27Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>100km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>95km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">高能无界，我敢不凡，九号旗舰智能电动踏板摩托车</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 九号E150 MK2 -->
+                            <div class="vehicle-card" data-brand="ninebot" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="img/E150 MK2.png" alt="E150 MK2">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>E150 MK2</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V 27Ah*2锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>100km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>110km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">运动骑行，进阶之选；引领摩托车智能电动化新时代</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 极核品牌 -->
+                <div class="brand-section" id="aieagle">
+                    <div class="brand-header">
+                        <img src="https://img.icons8.com/color/48/000000/lightning-bolt.png" alt="极核">
+                        <h2>极核电动</h2>
+                        <span class="brand-tag">高性能电动</span>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-bicycle"></i> 电动轻便摩托车</h3>
+                        <div class="vehicles-grid">
+                            
+                            
+                            <!-- 极核AE5i Pro 电轻摩 -->
+                            <div class="vehicle-card" data-brand="aieagle" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/AE5i Pro 电轻摩.png" alt="AE5i Pro 电轻摩">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>AE5i Pro 电轻摩</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V38Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>47km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>72km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">大排量燃油摩托级双肩围栏式车架，时刻精准响应，安全感拉满动态双通道ABS+eTCS</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+
+                            <!-- 极核AE7 电轻摩 -->
+                            <div class="vehicle-card" data-brand="aieagle" data-type="bicycle">
+                                <div class="vehicle-img">
+                                    <img src="img/AE7 电轻摩.png" alt="AE7 电轻摩">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>AE7 电轻摩</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V38Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>47km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>72km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">大排量燃油摩托级双肩围栏式车架，时刻精准响应，安全感拉满动态双通道ABS+eTCS</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+
+                        </div>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3><i class="fas fa-motorcycle"></i> 电动摩托车</h3>
+                        <div class="vehicles-grid">
+                            <!-- 极核CYBER -->
+                            <div class="vehicle-card" data-brand="aieagle" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="https://images.unsplash.com/photo-1558981001-1997aaf0ba7d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=686&q=80" alt="极核CYBER">
+                                    <span class="price">¥21,999</span>
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>极核CYBER</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V50Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>120km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>150km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">未来主义设计，超高性能电动摩托车，赛道级配置，极致体验。</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                            
+                            <!-- 极核A8 -->
+                            <div class="vehicle-card" data-brand="aieagle" data-type="motorcycle">
+                                <div class="vehicle-img">
+                                    <img src="https://images.unsplash.com/photo-1558981285-6f0c94958bb6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="极核A8">
+                                    <span class="price">¥8,999</span>
+                                </div>
+                                <div class="vehicle-info">
+                                    <h4>极核A8</h4>
+                                    <div class="specs">
+                                        <div class="spec">
+                                            <i class="fas fa-battery-full"></i>
+                                            <span>72V25Ah锂电</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-tachometer-alt"></i>
+                                            <span>60km/h</span>
+                                        </div>
+                                        <div class="spec">
+                                            <i class="fas fa-road"></i>
+                                            <span>90km续航</span>
+                                        </div>
+                                    </div>
+                                    <p class="description">运动型电动摩托车，智能操控系统，平衡性能与实用性。</p>
+                                    <button class="detail-btn">查看详情</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 车型详情模态框 -->
+    <div class="modal" id="vehicleModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle"></h3>
+                    <div class="modal-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">品牌</span>
+                            <span id="modalBrand" class="spec-value"></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">类型</span>
+                            <span id="modalType" class="spec-value"></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">电池</span>
+                            <span id="modalBattery" class="spec-value"></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">最高速度</span>
+                            <span id="modalSpeed" class="spec-value"></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">续航里程</span>
+                            <span id="modalRange" class="spec-value"></span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">价格</span>
+                            <span id="modalPrice" class="spec-value price"></span>
+                        </div>
+                    </div>
+                    <p id="modalDescription" class="modal-description"></p>
+                    <button class="buy-btn">咨询购买</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>电动车品牌展示</h4>
+                    <p>展示小牛、九号、极核三大品牌的电动自行车与电动摩托车，为您提供全面的车型信息与对比。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>品牌官网</h4>
+                    <ul>
+                        <li><a href="https://www.niu.com" target="_blank">小牛电动</a></li>
+                        <li><a href="https://www.segwayninebot.com" target="_blank">九号公司</a></li>
+                        <li><a href="https://www.aieagle.com" target="_blank">极核电动</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>车型类型</h4>
+                    <ul>
+                        <li>电动自行车</li>
+                        <li>电动摩托车</li>
+                        <li>新国标车型</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 电动车品牌展示网页. 仅用于展示目的.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
